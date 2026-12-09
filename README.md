@@ -13,17 +13,17 @@ OUTSIDE  ? "config.json"
 
 ## Install the current release
 
-Requires Node.js 24.8+ and Git. [Version 0.4.2](https://www.npmjs.com/package/@hexmillionaire/agent-lanes).
+Requires Node.js 24.8+ and Git. [Version 0.4.3](https://www.npmjs.com/package/@hexmillionaire/agent-lanes).
 
 ```sh
-npm install -g @hexmillionaire/agent-lanes@0.4.2
+npm install -g @hexmillionaire/agent-lanes@0.4.3
 agent-lanes --help
 ```
 
-For a single command, use `npx --yes @hexmillionaire/agent-lanes@0.4.2 --help`. The versioned GitHub release archive remains an alternative:
+For a single command, use `npx --yes @hexmillionaire/agent-lanes@0.4.3 --help`. The versioned GitHub release archive remains an alternative:
 
 ```sh
-npm install -g https://github.com/hexmillionaire/Agent-Lanes/releases/download/v0.4.2/hexmillionaire-agent-lanes-0.4.2.tgz
+npm install -g https://github.com/hexmillionaire/Agent-Lanes/releases/download/v0.4.3/hexmillionaire-agent-lanes-0.4.3.tgz
 ```
 
 The [connected quickstart](docs/QUICKSTART.md) walks through a task using Agent Lanes, Agent Desk, and Agent Lanes MCP. No model API key is needed.
